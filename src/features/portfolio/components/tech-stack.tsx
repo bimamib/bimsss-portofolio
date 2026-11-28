@@ -47,7 +47,7 @@ export function TechStack() {
                       href={tech.href}
                       target="_blank"
                       rel="noopener"
-                      className="flex h-(--badge-height) items-center justify-center gap-1.5 rounded-lg bg-muted/60 px-1.75 font-mono text-xs text-foreground inset-ring-1 inset-ring-border transition-colors hover:bg-muted/90 [&_svg]:pointer-events-none [&_svg]:size-3.5 [&_svg]:shrink-0"
+                      className="flex h-(--badge-height) items-center justify-center gap-1.5 rounded-xl bg-muted/60 px-1.75 font-mono text-xs text-foreground inset-ring-1 inset-ring-border transition-colors hover:bg-muted/90 [&_svg]:pointer-events-none [&_svg]:size-3.5 [&_svg]:shrink-0"
                     >
                       {tech.iconId === "chatgpt" ? (
                         <>
@@ -69,7 +69,7 @@ export function TechStack() {
                         <img
                           src="/icons/vscode-plain-2.svg"
                           alt=""
-                          className="size-4 shrink-0 object-contain"
+                          className="size-3.5 shrink-0 object-contain"
                         />
                       ) : (
                         <svg
