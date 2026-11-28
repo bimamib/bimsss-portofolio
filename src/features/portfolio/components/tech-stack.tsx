@@ -74,12 +74,20 @@ export function TechStack() {
                         //   aria-hidden
                         //   className="size-4 shrink-0 object-contain"
                         // />
-                        <img
-                          src="/icons/vscode-plain.svg"
-                          alt=""
-                          aria-hidden
-                          className="size-4 shrink-0 object-contain"
-                        />
+                        <>
+                          <img
+                            src="/icons/vscode-plain.svg"
+                            alt=""
+                            aria-hidden
+                            className="size-4 shrink-0 object-contain dark:hidden"
+                          />
+                          <img
+                            src="/icons/vscode-alt.svg"
+                            alt=""
+                            aria-hidden
+                            className="hidden size-4 shrink-0 object-contain dark:block"
+                          />
+                        </>
                       ) : (
                         <svg
                           viewBox="0 0 24 24"
