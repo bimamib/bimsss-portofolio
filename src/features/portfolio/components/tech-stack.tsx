@@ -67,7 +67,7 @@ export function TechStack() {
                         </>
                       ) : tech.iconId === "vscode" ? (
                         <img
-                          src="/icons/vscode.svg"
+                          src="/icons/vscode-original.svg"
                           alt=""
                           aria-hidden
                           className="size-4 shrink-0 object-contain"
