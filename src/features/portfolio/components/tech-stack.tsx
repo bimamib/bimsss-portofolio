@@ -75,7 +75,7 @@ export function TechStack() {
                         //   className="size-4 shrink-0 object-contain"
                         // />
                         <img
-                          src="/icons/vscode-original-optimized.svg"
+                          src="/icons/vscode-plain-2.svg"
                           alt=""
                           aria-hidden="true"
                           width={20}
