@@ -66,11 +66,19 @@ export function TechStack() {
                           />
                         </>
                       ) : tech.iconId === "vscode" ? (
+                        // <img
+                        //   src="/icons/vscode-original.svg"
+                        //   alt=""
+                        //   aria-hidden
+                        //   className="size-4 shrink-0"
+                        // />
                         <img
-                          src="/icons/vscode-original.svg"
+                          src="/icons/vscode-plain.svg"
                           alt=""
+                          width={16}
+                          height={16}
                           aria-hidden
-                          className="size-4 shrink-0"
+                          className="size-4 shrink-0 object-contain"
                         />
                       ) : (
                         <svg
