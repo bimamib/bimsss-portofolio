@@ -1,5 +1,7 @@
 "use client"
 
+import type { CSSProperties } from "react"
+
 import { useTranslation } from "@/lib/i18n/use-translation"
 
 import { STACK_CATEGORIES, TECH_STACK } from "../data/tech-stack"
@@ -45,7 +47,7 @@ export function TechStack() {
                       href={tech.href}
                       target="_blank"
                       rel="noopener"
-                      className="flex h-(--badge-height) items-center justify-center gap-1.5 rounded-lg bg-muted/60 px-1.75 font-mono text-xs text-foreground inset-ring-1 inset-ring-border transition-colors hover:bg-muted/90 [&_svg]:pointer-events-none [&_svg]:size-3.5 [&_svg]:shrink-0 [&_svg]:text-muted-foreground/80"
+                      className="flex h-(--badge-height) items-center justify-center gap-1.5 rounded-lg bg-muted/60 px-1.75 font-mono text-xs text-foreground inset-ring-1 inset-ring-border transition-colors hover:bg-muted/90 [&_svg]:pointer-events-none [&_svg]:size-3.5 [&_svg]:shrink-0"
                     >
                       {tech.iconId === "chatgpt" ? (
                         <>
@@ -68,13 +70,20 @@ export function TechStack() {
                           src="/icons/vscode.svg"
                           alt=""
                           aria-hidden
-                          className="size-3.5 shrink-0"
+                          className="size-3.5 shrink-0 object-contain"
                         />
                       ) : (
                         <svg
                           viewBox="0 0 24 24"
-                          aria-hidden
-                          style={{ color: tech.color }}
+                          aria-hidden="true"
+                          className="size-3.5 shrink-0 [color:var(--tech-icon-color)] dark:[color:var(--tech-icon-dark-color)]"
+                          style={
+                            {
+                              "--tech-icon-color": tech.color,
+                              "--tech-icon-dark-color":
+                                tech.darkColor ?? tech.color,
+                            } as CSSProperties
+                          }
                         >
                           <use
                             href={`/icons/tech-stack-v1.svg#${tech.iconId}`}

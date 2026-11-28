@@ -178,7 +178,8 @@ export const TECH_STACK: TechStack[] = [
     title: "Next.js",
     href: "https://nextjs.org/",
     iconId: "nextjs",
-    color: "#FFFFFF",
+    darkColor: "#FFFFFF",
+    color: "#000000",
     categories: ["Frontend"],
   },
   {
@@ -212,7 +213,8 @@ export const TECH_STACK: TechStack[] = [
     title: "Bun",
     href: "https://bun.sh/",
     iconId: "bun",
-    color: "#F9F1E1",
+    color: "#000000",
+    darkColor: "#F9F1E1",
     categories: ["Backend"],
   },
   {
@@ -221,6 +223,7 @@ export const TECH_STACK: TechStack[] = [
     href: "https://www.iso.org/standard/76583.html",
     iconId: "mysql",
     color: "#4479A1",
+    darkColor: "#79B7E5",
     categories: ["Backend"],
   },
   {
@@ -253,6 +256,7 @@ export const TECH_STACK: TechStack[] = [
     href: "https://www.postgresql.org",
     iconId: "postgresql",
     color: "#4169E1",
+    darkColor: "#8AB4FF",
     categories: ["Backend"],
   },
 
@@ -278,7 +282,8 @@ export const TECH_STACK: TechStack[] = [
     title: "GitHub",
     href: "https://github.com/",
     iconId: "github",
-    color: "#F0F0F0",
+    color: "#181717",
+    darkColor: "#F0F0F0",
     categories: ["DevOps / Cloud"],
   },
   // {

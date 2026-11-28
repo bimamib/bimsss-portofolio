@@ -4,5 +4,6 @@ export type TechStack = {
   href: string
   iconId: string
   color: string
+  darkColor?: string
   categories: string[]
 }
