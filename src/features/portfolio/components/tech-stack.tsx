@@ -70,7 +70,7 @@ export function TechStack() {
                           src="/icons/vscode.svg"
                           alt=""
                           aria-hidden
-                          className="size-3.5 shrink-0 object-contain"
+                          className="size-4 shrink-0 object-contain"
                         />
                       ) : (
                         <svg
