@@ -80,7 +80,7 @@ export function TechStack() {
                           aria-hidden="true"
                           width={20}
                           height={20}
-                          className="size-4 shrink-0 object-contain dark:hidden"
+                          className="size-4 shrink-0 object-contain"
                         />
                       ) : (
                         <svg
