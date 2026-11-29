@@ -198,6 +198,38 @@ export const TECH_STACK: TechStack[] = [
     color: "#06B6D4",
     categories: ["Frontend"],
   },
+  {
+    key: "alpinedotjs",
+    title: "Alpine.js",
+    href: "https://alpinejs.dev/",
+    iconId: "alpinedotjs",
+    color: "#8BC0D0",
+    categories: ["Frontend"],
+  },
+  {
+    key: "bootstrap",
+    title: "Bootstrap",
+    href: "https://getbootstrap.com/docs/5.3/about/brand",
+    iconId: "bootstrap",
+    color: "#7952B3",
+    categories: ["Frontend"],
+  },
+  {
+    key: "chakraui",
+    title: "Chakra UI",
+    href: "https://chakra-ui.com/",
+    iconId: "chakraui",
+    color: "#1BB2A9",
+    categories: ["Frontend"],
+  },
+  {
+    key: "daisyui",
+    title: "DaisyUI",
+    href: "https://daisyui.com/",
+    iconId: "daisyui",
+    color: "#FFC63A",
+    categories: ["Frontend"],
+  },
 
   // Backend
   {
