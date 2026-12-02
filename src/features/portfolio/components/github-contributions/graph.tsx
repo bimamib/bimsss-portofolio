@@ -165,6 +165,8 @@ export function GitHubContributionGraph({
               data-level={level}
               d={path}
               key={level}
+              // memberikan efek transisi yang halus saat level kontribusi berubah
+              style={{ transition: "fill 300ms ease" }}
             />
           ))}
           {hovered && (
@@ -216,6 +218,8 @@ export function GitHubContributionGraph({
                 data-level={level}
                 height={BLOCK_SIZE}
                 width={BLOCK_SIZE}
+                // memberikan efek transisi yang halus saat level kontribusi berubah
+                style={{ transition: "fill 300ms ease" }}
               />
             </svg>
           ))}

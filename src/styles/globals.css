@@ -1185,3 +1185,47 @@
 @utility animate-stamp-pop {
   animation: stamp-pop 0.4s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
+
+/*
+  =========================================
+    Contribution Graph Colors
+  =========================================
+*/
+/* GitHub Contributions - Light Mode */
+:root {
+  --contribution-level-0: #f7f8f8;
+  --contribution-level-1: #dbeafe;
+  --contribution-level-2: #93c5fd;
+  --contribution-level-3: #3b82f6;
+  --contribution-level-4: #1d4ed8;
+}
+
+/* GitHub Contributions - Dark Mode */
+.dark {
+  --contribution-level-0: #0d0d0d;
+  --contribution-level-1: #102a56;
+  --contribution-level-2: #174ea6;
+  --contribution-level-3: #2563eb;
+  --contribution-level-4: #60a5fa;
+}
+
+/* Contribution SVG colors */
+.contribution-level[data-level="0"] {
+  fill: var(--contribution-level-0);
+}
+
+.contribution-level[data-level="1"] {
+  fill: var(--contribution-level-1);
+}
+
+.contribution-level[data-level="2"] {
+  fill: var(--contribution-level-2);
+}
+
+.contribution-level[data-level="3"] {
+  fill: var(--contribution-level-3);
+}
+
+.contribution-level[data-level="4"] {
+  fill: var(--contribution-level-4);
+}
