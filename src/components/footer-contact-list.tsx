@@ -398,7 +398,7 @@ function EnvelopeCard({ address }: { address: string }) {
   )
 }
 
-/** "https://github.com/zickrian" → "@zickrian"; falls back to the host. */
+/** "https://github.com/bimamib" → "@bimamaib"; falls back to the host. */
 function handleFor(link: SocialLink) {
   try {
     const url = new URL(link.href)
