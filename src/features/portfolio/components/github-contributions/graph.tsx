@@ -38,6 +38,14 @@ const dateFormatter = new Intl.DateTimeFormat("en-US", {
   timeZone: "UTC",
 })
 
+const THEME = [
+  'data-[level="0"]:fill-[#eff2f5] dark:data-[level="0"]:fill-[#151b23]',
+  'data-[level="1"]:fill-[#b6e3ff] dark:data-[level="1"]:fill-[#0c2d6b]',
+  'data-[level="2"]:fill-[#54aeff] dark:data-[level="2"]:fill-[#1158c7]',
+  'data-[level="3"]:fill-[#0969da] dark:data-[level="3"]:fill-[#58a6ff]',
+  'data-[level="4"]:fill-[#0a3069] dark:data-[level="4"]:fill-[#cae8ff]',
+].join(" ")
+
 type PositionedDay = {
   count: number
   date: string
@@ -161,7 +169,7 @@ export function GitHubContributionGraph({
           </g>
           {calendar.paths.map((path, level) => (
             <path
-              className="contribution-level"
+              className={THEME}
               data-level={level}
               d={path}
               key={level}
@@ -214,7 +222,7 @@ export function GitHubContributionGraph({
           {calendar.paths.map((_, level) => (
             <svg height={BLOCK_SIZE} key={level} width={BLOCK_SIZE}>
               <rect
-                className="contribution-level"
+                className={THEME}
                 data-level={level}
                 height={BLOCK_SIZE}
                 width={BLOCK_SIZE}
