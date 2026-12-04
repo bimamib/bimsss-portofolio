@@ -47,7 +47,8 @@ function getClientIp(req: Request): string {
 }
 
 type IpRateLimitResult =
-  { allowed: true } | { allowed: false; resetInMs: number }
+  | { allowed: true }
+  | { allowed: false; resetInMs: number }
 
 function checkIpRateLimit(ip: string): IpRateLimitResult {
   const now = Date.now()
@@ -409,14 +410,14 @@ export async function POST(req: Request) {
     // Send both emails concurrently
     const [ownerResult, senderResult] = await Promise.allSettled([
       resend.emails.send({
-        from: `${USER.displayName} Portfolio <hello@zickrian.dev>`,
+        from: `${USER.displayName} Portofolio <onboarding@resend.dev>`,
         to: [OWNER_EMAIL],
         replyTo: senderEmail,
         subject: `[Contact] ${subject} - from ${senderName}`,
         html: buildOwnerHtml(payload),
       }),
       resend.emails.send({
-        from: `${USER.displayName} <hello@zickrian.dev>`,
+        from: `${USER.displayName} Portofolio <onboarding@resend.dev>`,
         to: [senderEmail],
         subject: `Message received! – ${USER.displayName}`,
         html: buildSenderHtml(payload),
