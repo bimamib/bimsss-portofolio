@@ -212,7 +212,17 @@ export default function RootLayout({
             browser never opens a connection to either, so hinting them just
             wasted a connection slot and tripped Lighthouse's unused-preconnect
             audit. */}
-        <script dangerouslySetInnerHTML={{ __html: themeColorBootstrap }} />
+        <Script
+          id="theme-color-bootstrap"
+          strategy="beforeInteractive"
+          dangerouslySetInnerHTML={{ __html: themeColorBootstrap }}
+        />
+        <link
+          rel="alternate"
+          type="text/markdown"
+          href="/llms.txt"
+          title="LLMs.txt"
+        />
         <link
           rel="preload"
           href="/fonts/roboto-regular.ttf"
@@ -220,7 +230,28 @@ export default function RootLayout({
           type="font/ttf"
           crossOrigin="anonymous"
         />
-        <script
+        {/* Decorative display face, used only by panel titles and the footer
+            colophon - all below the fold. Preloaded so it never swaps in late,
+            but at low priority so its 73 KB never competes with the LCP
+            banner on a mobile connection. */}
+        <link
+          rel="preload"
+          href="/fonts/petitformalscript-regular.ttf"
+          as="font"
+          type="font/ttf"
+          fetchPriority="low"
+          crossOrigin="anonymous"
+        />
+        <link
+          rel="preload"
+          href="/fonts/roboto-mono-regular.ttf"
+          as="font"
+          type="font/ttf"
+          crossOrigin="anonymous"
+        />
+        <Script
+          id="root-jsonld"
+          strategy="beforeInteractive"
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify(getRootJsonLd()).replace(/</g, "\\u003c"),
