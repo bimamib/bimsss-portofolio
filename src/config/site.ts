@@ -1,7 +1,7 @@
 import { USER } from "@/features/portfolio/data/user"
 import type { NavItem } from "@/types/nav"
 
-const DEFAULT_SITE_URL = "https://bimaa-portofolio-v3.vercel.app/"
+const DEFAULT_SITE_URL = "https://bimaa-portofolio.vercel.app/"
 
 function normalizeSiteUrl(value?: string) {
   if (!value) return DEFAULT_SITE_URL
@@ -38,7 +38,7 @@ export const MAIN_NAV: NavItem[] = [
   },
 ]
 
-export const X_HANDLE = "@bimamib"
+export const X_HANDLE = "@423______"
 export const GITHUB_USERNAME = "bimamib"
 export const UTM_PARAMS = {
   utm_source: "bimamib",

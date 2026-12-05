@@ -21,7 +21,7 @@ const SpeedInsights =
       )
     : null
 
-const fallbackProfileTitle = `${USER.displayName} | AI & Machine Learning Engineer`
+const fallbackProfileTitle = `${USER.displayName} | Front-End Web & Mobile Development`
 const profileTitle = USER.seoTitle ?? fallbackProfileTitle
 const profileDescription = USER.seoDescription ?? USER.bio
 
