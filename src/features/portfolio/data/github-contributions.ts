@@ -135,26 +135,3 @@ export const getGitHubContributions = unstable_cache(
   ["github-contributions"],
   { revalidate: 86400 }
 )
-
-// // Update Code
-// export const getGitHubContributions = unstable_cache(
-//   async () => {
-//     const res = await fetch(
-//       `https://github-contributions-api.jogruber.de/v4/${GITHUB_USERNAME}?y=all`,
-//       { signal: AbortSignal.timeout(5000) }
-//     )
-//     if (!res.ok) {
-//       throw new Error(`GitHub contributions request failed: ${res.status}`)
-//     }
-//     const data = (await res.json()) as GitHubContributionsResponse
-//     const contributions = data.contributions
-
-//     if (!Array.isArray(contributions) || !contributions.every(isActivity)) {
-//       throw new Error("GitHub contributions response has an invalid shape")
-//     }
-
-//     return contributions
-//   },
-//   ["github-contributions"],
-//   { revalidate: 3600 }
-// )
