@@ -6,15 +6,16 @@ import { SITE_INFO } from "@/config/site"
 import { createPageMetadata } from "@/lib/seo"
 import { cn } from "@/lib/utils"
 
-const title = "AI & Software Project Gallery"
+const title = "Front-End & Mobile Project Gallery"
 const description =
-  "A look at my AI projects, hackathons, technical events, and the software work behind them."
+  "A showcase of my front-end web and mobile development projects, including the interfaces and user experiences behind them."
 const keywords = [
-  "Firdaus Khotibul Zickrian gallery",
-  "zickrian portfolio gallery",
-  "AI project showcase",
-  "machine learning project gallery",
-  "software engineering portfolio",
+  "Bima Prasetio gallery",
+  "Bima Prasetio portfolio gallery",
+  "front-end project showcase",
+  "web development project gallery",
+  "mobile development projects",
+  "user interface portfolio",
 ]
 
 export const metadata = createPageMetadata({
