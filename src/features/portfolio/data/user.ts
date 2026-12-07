@@ -28,7 +28,7 @@ export const USER: User = {
   address: "Indonesia",
   email: "YmltYXByYXN0MTYwMUBnbWFpbC5jb20=", // base64 of bimaprast1601@gmail.com
   phone: "+62 812-1238-2274",
-  website: "https://bimaa-portofolio-v3.vercel.app/",
+  website: "https://bimsss-portofolio.vercel.app/",
 
   jobTitle: "Front-End Web Developer",
   seoTitle: "Bima Prasetio | Front-End Web Developer",
@@ -50,7 +50,7 @@ export const USER: User = {
   avatar: "/image/bimss.webp",
   ogImage: "/image/og-1.png",
   sameAs: [
-    "https://bimaa-portofolio-v3.vercel.app/",
+    "https://bimsss-portofolio.vercel.app/",
     "https://github.com/bimamib",
     "https://linkedin.com/in/bimamib/",
     // "https://medium.com/@zickriann",
@@ -79,5 +79,5 @@ export const USER: User = {
   // Full ISO 8601 datetimes: Schema.org dateCreated/dateModified expect a
   // time component, and date-only values trip up structured-data validators.
   dateCreated: "2023-11-01T00:00:00Z",
-  dateModified: "2026-07-20T00:00:00Z",
+  dateModified: "2026-12-07T00:00:00Z",
 }
