@@ -112,9 +112,10 @@ const dictionary = {
       home: "Home",
     },
     notFound: {
-      message: "This page doesn't exist, or it moved somewhere else.",
-      goHome: "Go to Home",
-      browseProjects: "Browse projects",
+      message:
+        "Looks like this page doesn’t exist (yet). Just like a blank space in a conversation, there’s nothing to respond to. Go back to",
+      home: "home",
+      suffix: "and rejoin the conversation.",
     },
     blog: {
       loadErrorTitle: "Couldn't load posts right now",
@@ -170,7 +171,7 @@ const dictionary = {
       sendingLimitReached: (limit: number, wait: string) =>
         `⏳ **Sending limit reached.**\n\nYou've already sent ${limit} emails in the last hour. Try again in **${wait}**.`,
       emailSentSuccess: (name: string, email: string, remaining: number) =>
-        `✅ **Email sent successfully!**\n\nThe message from **${name}** has been sent to Bimss. You will receive a confirmation at **${email}**.\n\nThanks for reaching out! 🙌${remaining > 0 ? `\n\n🚀 *Remaining email quota: **${remaining}x** in this hour.*` : ""}`,
+        `✅ **Email sent successfully!**\n\nThe message from **${name}** has been sent to **Bimss**. You will receive a confirmation at **${email}**.\n\nThanks for reaching out! 🙌${remaining > 0 ? `\n\n🚀 *Remaining email quota: **${remaining}x** in this hour.*` : ""}`,
     },
   },
   id: {
@@ -279,9 +280,10 @@ const dictionary = {
       home: "Beranda",
     },
     notFound: {
-      message: "Halaman ini tidak ada, atau sudah dipindahkan.",
-      goHome: "Ke Beranda",
-      browseProjects: "Lihat proyek",
+      message:
+        "Sepertinya halaman ini belum ada (belum dibuat). Layaknya jeda hening dalam percakapan, tidak ada yang dapat direspons. Kembali ke",
+      home: "beranda",
+      suffix: "dan bergabung kembali ke percakapan.",
     },
     blog: {
       loadErrorTitle: "Gagal memuat tulisan saat ini",
