@@ -1,16 +1,20 @@
 import { ChatWidget } from "@/components/chat-widget"
-import { InteractiveDotsField } from "@/components/interactive-dots-field"
+import { PixelBlast } from "@/components/pixel-blast"
 import { SiteFooter } from "@/components/site-footer"
 import { PortfolioNavbar } from "@/features/portfolio/components/portfolio-navbar"
 import { ProfileHeader } from "@/features/portfolio/components/profile-header"
 
-export default function AppLayout({ children }: { children: React.ReactNode }) {
+export default async function AppLayout({
+  children,
+}: {
+  children: React.ReactNode
+}) {
   return (
     // No padding reacts to the chat opening, on purpose: the panel occupies the
     // gutter beside the centred column rather than displacing it, so opening the
     // chat never moves a single thing on the page.
     <div className="group/layout relative">
-      <InteractiveDotsField />
+      <PixelBlast />
       {/* Invisible until tabbed to. Without it, reaching the content by keyboard
           means walking the whole header and nav on every single page. */}
       <a

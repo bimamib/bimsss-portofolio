@@ -677,7 +677,9 @@
 
   & > span {
     @apply tracking-[0.08em];
-    color: color-mix(in oklab, var(--color-muted-foreground) 72%, transparent);
+    /* 72% landed on 4.45:1 against the dark card - just under WCAG AA. 78%
+       clears it at 5.1:1 and is the same muted grey to the eye. */
+    color: color-mix(in oklab, var(--color-muted-foreground) 78%, transparent);
   }
 
   & time,
