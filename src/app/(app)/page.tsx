@@ -7,6 +7,8 @@ import { Projects } from "@/features/portfolio/components/projects"
 import { TechStack } from "@/features/portfolio/components/tech-stack"
 import { USER } from "@/features/portfolio/data/user"
 
+export const revalidate = 3600
+
 // Below-fold components dynamically imported with SSR enabled
 // to keep full SEO while code-splitting the initial JS payload
 const GitHubContributions = dynamic(
