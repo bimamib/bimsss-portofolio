@@ -1,13 +1,13 @@
 "use client"
 
 import {
-  CaretDown,
-  GearSix,
-  Monitor,
-  Moon,
-  SpeakerHigh,
-  SpeakerX,
-  Sun,
+  CaretDownIcon,
+  GearSixIcon,
+  MonitorIcon,
+  MoonIcon,
+  SpeakerHighIcon,
+  SpeakerXIcon,
+  SunIcon,
 } from "@phosphor-icons/react"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
@@ -245,6 +245,18 @@ function IconChat({ className, active = false }: IconProps) {
   )
 }
 
+export function IconSettings({ className, active = false }: IconProps) {
+  return (
+    <GearSixIcon
+      className={cn(
+        "transition-transform duration-300 ease-out group-hover:scale-105 group-hover:rotate-3",
+        className
+      )}
+      weight="duotone"
+    />
+  )
+}
+
 export function PortfolioNavbar({ className }: { className?: string }) {
   const pathname = usePathname()
   const { setIsChatOpen } = useChat()
@@ -338,7 +350,7 @@ export function PortfolioNavbar({ className }: { className?: string }) {
     {
       id: "settings",
       label: t.nav.settings,
-      icon: GearSix,
+      icon: IconSettings,
       type: "action" as const,
       onClick: () => {
         playNavigation()
@@ -438,7 +450,7 @@ export function PortfolioNavbar({ className }: { className?: string }) {
                 {item.label}
               </span>
               {item.id === "settings" && (
-                <CaretDown
+                <CaretDownIcon
                   className={cn(
                     "hidden size-3 shrink-0 transition-transform duration-200 sm:block",
                     settingsOpen && "rotate-180"
@@ -500,21 +512,21 @@ export function PortfolioNavbar({ className }: { className?: string }) {
                 pressed={theme === "light"}
                 onClick={() => setTheme("light")}
               >
-                <Sun size={16} weight="duotone" aria-hidden />
+                <SunIcon size={16} weight="duotone" aria-hidden />
               </SettingsOption>
               <SettingsOption
                 label={t.settings.system}
                 pressed={theme === "system"}
                 onClick={() => setTheme("system")}
               >
-                <Monitor size={16} weight="duotone" aria-hidden />
+                <MonitorIcon size={16} weight="duotone" aria-hidden />
               </SettingsOption>
               <SettingsOption
                 label={t.settings.dark}
                 pressed={theme === "dark"}
                 onClick={() => setTheme("dark")}
               >
-                <Moon size={16} weight="duotone" aria-hidden />
+                <MoonIcon size={16} weight="duotone" aria-hidden />
               </SettingsOption>
             </SettingsRow>
 
@@ -524,14 +536,14 @@ export function PortfolioNavbar({ className }: { className?: string }) {
                 pressed={enabled}
                 onClick={() => setEnabled(true)}
               >
-                <SpeakerHigh size={16} weight="duotone" aria-hidden />
+                <SpeakerHighIcon size={16} weight="duotone" aria-hidden />
               </SettingsOption>
               <SettingsOption
                 label={t.settings.soundOff}
                 pressed={!enabled}
                 onClick={() => setEnabled(false)}
               >
-                <SpeakerX size={16} weight="duotone" aria-hidden />
+                <SpeakerXIcon size={16} weight="duotone" aria-hidden />
               </SettingsOption>
             </SettingsRow>
           </div>
