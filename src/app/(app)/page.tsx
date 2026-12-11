@@ -38,8 +38,6 @@ const Certifications = dynamic(
   { ssr: true }
 )
 
-export const revalidate = 3600
-
 export const metadata: Metadata = {
   title: {
     absolute: USER.seoTitle ?? USER.displayName,
