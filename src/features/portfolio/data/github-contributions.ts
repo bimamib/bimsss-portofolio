@@ -33,7 +33,7 @@ function isActivity(value: unknown): value is Activity {
 async function fetchFromJogruber(username: string): Promise<Activity[] | null> {
   try {
     const res = await fetch(
-      `https://github-contributions-api.jogruber.de/v4/${username}?y=all`,
+      `https://github-contributions-api.jogruber.de/v4/${username}?y=last`,
       {
         headers: { Accept: "application/json" },
         signal: AbortSignal.timeout(5000),
