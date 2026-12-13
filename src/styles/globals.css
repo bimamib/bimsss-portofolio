@@ -622,7 +622,7 @@
 
   /* The `├`: a vertical spine down the column, plus a tick out to each row. */
   & li {
-    @apply relative flex min-h-7 items-center pl-4.5 font-handwritten text-[1.1rem] tracking-wide;
+    @apply relative flex min-h-7 items-center pl-4.5 font-sans text-[0.85rem] tracking-wide;
   }
 
   & li::before,
@@ -656,7 +656,7 @@
 }
 
 @utility footer-label {
-  @apply mb-1.5 font-handwritten text-[1.15rem] tracking-[0.18em] uppercase select-none;
+  @apply mb-1.5 font-mono text-[1.15rem] tracking-[0.18em] uppercase select-none;
   color: color-mix(in oklab, var(--color-muted-foreground) 75%, transparent);
 }
 
@@ -673,7 +673,7 @@
 }
 
 @utility footer-stamp-lines {
-  @apply flex flex-col gap-px font-handwritten text-[1.1rem] tracking-wide;
+  @apply flex flex-col gap-px font-mono text-[0.85rem] tracking-wide;
 
   & > span {
     @apply tracking-[0.08em];

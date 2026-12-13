@@ -35,7 +35,7 @@ export async function SiteFooter() {
               desktop where it anchors the row. */}
           <div className="col-span-2 flex flex-col justify-between gap-6 sm:order-first sm:col-span-1">
             <div>
-              <p className="font-handwritten tracking-tight">
+              <p className="font-sans tracking-tight">
                 © {year} {USER.displayName}
               </p>
               {/* The handle echoed in braille - a printer's mark on the sheet. */}
