@@ -30,10 +30,10 @@ function isActivity(value: unknown): value is Activity {
   )
 }
 
-async function fetchFromJogruber(): Promise<Activity[] | null> {
+async function fetchFromJogruber(username: string): Promise<Activity[] | null> {
   try {
     const res = await fetch(
-      `https://github-contributions-api.jogruber.de/v4/bimamib?y=last`,
+      `https://github-contributions-api.jogruber.de/v4/${username}?y=all`,
       {
         headers: { Accept: "application/json" },
         signal: AbortSignal.timeout(5000),
@@ -120,7 +120,7 @@ export const getGitHubContributions = unstable_cache(
   // 1. Primary: jogruber API for full multi-year history.
   // 2. Fallback: official GitHub public profile HTML endpoint for rock-solid 1-year history.
   async () => {
-    const jogruberResult = await fetchFromJogruber()
+    const jogruberResult = await fetchFromJogruber(GITHUB_USERNAME)
     if (jogruberResult) {
       return jogruberResult
     }
