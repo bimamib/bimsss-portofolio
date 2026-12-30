@@ -1,8 +1,6 @@
 import fs from "node:fs"
 import path from "node:path"
 
-import sharp from "sharp"
-
 /**
  * Loads the SEO/logo and profile images from public/, converts them to PNG
  * buffers in-memory at module-load time, and exposes base64 data URIs.
@@ -23,28 +21,13 @@ import sharp from "sharp"
  * Top-level await is required here for the sharp conversion. Next.js 16 +
  * Turbopack support TLA in ESM modules.
  */
-const webpBuffer = fs.readFileSync(
-  path.join(process.cwd(), "public/icons/bimss-seo.webp")
+const logo = fs.readFileSync(
+  path.join(process.cwd(), "public/icons/bimss-seo.png")
 )
 
-const pngBuffer = await sharp(webpBuffer)
-  .resize({
-    width: 256,
-    height: 256,
-    fit: "inside",
-    withoutEnlargement: true,
-  })
-  .png({ compressionLevel: 9, quality: 90 })
-  .toBuffer()
-
-const profileWebpBuffer = fs.readFileSync(
-  path.join(process.cwd(), "public/image/bimss.webp")
+const profile = fs.readFileSync(
+  path.join(process.cwd(), "public/image/bimss-og.png")
 )
 
-const profilePngBuffer = await sharp(profileWebpBuffer)
-  .resize({ width: 256, height: 256, fit: "cover" })
-  .png({ compressionLevel: 9, quality: 90 })
-  .toBuffer()
-
-export const SEO_LOGO_DATA_URI = `data:image/png;base64,${pngBuffer.toString("base64")}`
-export const PROFILE_IMAGE_DATA_URI = `data:image/png;base64,${profilePngBuffer.toString("base64")}`
+export const SEO_LOGO_DATA_URI = `data:image/png;base64,${logo.toString("base64")}`
+export const PROFILE_IMAGE_DATA_URI = `data:image/png;base64,${profile.toString("base64")}`
