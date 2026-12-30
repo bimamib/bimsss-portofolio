@@ -23,7 +23,7 @@ export async function SiteFooter() {
   // browser would not match the prerendered HTML.
   const year = new Date().getFullYear()
 
-  // Both calls behind it are cached for a day and swallow their own failures,
+  // Both calls behind it are cached and swallow their own failures,
   // so a slow or rate-limited GitHub degrades the card, never the page.
   const github = await getGitHubSocialCard()
 

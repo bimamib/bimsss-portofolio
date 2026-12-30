@@ -445,7 +445,7 @@ async function getGitHubContributionStatus(query: string) {
 
     return {
       available: true,
-      contributionDays: contributions.length,
+      contributionDays: contributions.filter(({ count }) => count > 0).length,
     }
   } catch {
     return {
