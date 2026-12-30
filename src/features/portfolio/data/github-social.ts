@@ -1,8 +1,10 @@
 import { unstable_cache } from "next/cache"
 
 import { GITHUB_USERNAME } from "@/config/site"
+import { getToday } from "@/utils/date"
 
 import { getGitHubContributions } from "./github-contributions"
+import { USER } from "./user"
 
 /** Weeks of history drawn in the footer hover card's mini calendar. */
 const CARD_WEEKS = 20
@@ -70,7 +72,7 @@ export async function getGitHubSocialCard(): Promise<GitHubSocialCard | null> {
   // it arrives newest-first, and `?y=all` pads the current year out to 31 Dec,
   // so the raw tail is the oldest days followed by unwritten future ones.
   // Sort ascending and cut at today before taking the recent window.
-  const today = new Date().toISOString().slice(0, 10)
+  const today = getToday(USER.timeZone)
   const upToToday = activities
     .filter((activity) => activity.date <= today)
     .sort((a, b) => a.date.localeCompare(b.date))

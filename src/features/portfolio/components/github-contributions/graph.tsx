@@ -202,8 +202,8 @@ export function GitHubContributionGraph({
                 </tooltip.TooltipTrigger>
                 <tooltip.TooltipContent className="font-sans">
                   <p>
-                    {hovered.count} contribution{hovered.count > 1 ? "s" : null}{" "}
-                    on{" "}
+                    {hovered.count} contribution
+                    {hovered.count === 1 ? null : "s"} on{" "}
                     {dateFormatter.format(
                       new Date(`${hovered.date}T00:00:00Z`)
                     )}

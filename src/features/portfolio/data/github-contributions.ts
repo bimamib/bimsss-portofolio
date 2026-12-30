@@ -111,10 +111,9 @@ async function fetchFromGitHubDirect(
 export const getGitHubContributions = unstable_cache(
   // Throws on failure instead of swallowing it here: `unstable_cache` only
   // memoizes a *resolved* value, so a caught-and-returned `[]` would get
-  // stored as "no contributions" for the full 24h `revalidate` window off the
-  // back of a single network hiccup - every visitor would see the empty
-  // fallback for a day. Letting it throw means a failed fetch is retried on
-  // the very next request instead.
+  // stored as "no contributions" for the full `revalidate` window off the back
+  // of a single network hiccup. Letting it throw means a failed fetch is
+  // retried on the very next request instead.
   //
   // Dual-source strategy:
   // 1. Primary: jogruber API for full multi-year history.
@@ -133,7 +132,7 @@ export const getGitHubContributions = unstable_cache(
     throw new Error("Failed to fetch GitHub contributions from all sources")
   },
   ["github-contributions"],
-  { revalidate: 86400 }
+  { revalidate: 3600 }
 )
 
 // import { unstable_cache } from "next/cache"
