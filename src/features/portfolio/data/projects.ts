@@ -1,6 +1,26 @@
 import type { Project, ProjectCollaboration } from "../types/projects"
 
 const COLLABORATION: Record<string, ProjectCollaboration> = {
+  "upload-images": {
+    ownership: "Individual project",
+    ownershipId: "Proyek Individu",
+    label: "Individual",
+    team: "Solo project",
+    role: "Fullstack Developer",
+    roleId: "Fullstack Developer",
+    contributions: [
+      "Developed Upload Images as an individual Next.js learning project in 2024, following YouTube tutorials.",
+      "Built the image upload, update, and delete features using Next.js App Router and API routes.",
+      "Connected the app to a PostgreSQL database through Prisma Client to store and manage image metadata.",
+      "Created a minimalist, responsive interface for managing images with Tailwind CSS.",
+    ],
+    contributionsId: [
+      "Mengembangkan Upload Images sebagai proyek pembelajaran Next.js secara mandiri pada tahun 2024 dengan mengikuti tutorial YouTube.",
+      "Membangun fitur upload, update, dan delete gambar menggunakan Next.js App Router dan API route.",
+      "Menghubungkan aplikasi ke database PostgreSQL melalui Prisma Client untuk menyimpan dan mengelola metadata gambar.",
+      "Membuat antarmuka yang minimalis dan responsif untuk mengelola gambar menggunakan Tailwind CSS.",
+    ],
+  },
   ngemeals: {
     ownership: "Individual project",
     ownershipId: "Proyek Individu",
@@ -354,6 +374,64 @@ const COLLABORATION: Record<string, ProjectCollaboration> = {
 }
 
 export const PROJECTS: Project[] = [
+  {
+    id: "upload-images",
+    title: "Upload Images - Next.js Image Management App",
+    category: "Next.js Web App",
+    categoryId: "Aplikasi Web Next.js",
+    tagline:
+      "A Next.js app for uploading, updating, and deleting images, backed by PostgreSQL through Prisma.",
+    taglineId:
+      "Aplikasi Next.js untuk mengunggah, memperbarui, dan menghapus gambar dengan database PostgreSQL melalui Prisma.",
+    seoDescription:
+      "An individual Next.js learning project developed in 2024 by following YouTube tutorials, featuring image upload, update, and delete with Prisma and PostgreSQL.",
+    year: "2024",
+    period: { start: "2024" },
+    image: "/projects/upload-images/upload-images-1.webp",
+    link: "https://upload-images-alpha.vercel.app/",
+    links: {
+      live: "https://upload-images-alpha.vercel.app/",
+      repo: "https://github.com/bimamib/nextjs-upload",
+    },
+    skills: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Prisma",
+      "PostgreSQL",
+    ],
+    coverSkills: ["Next.js", "Tailwind CSS", "Prisma"],
+    features: [
+      "Uploads new images into the system.",
+      "Updates images that have already been uploaded.",
+      "Deletes images that are no longer needed.",
+      "Stores image metadata in a PostgreSQL database through Prisma Client.",
+      "Provides a simple, minimalist, and responsive interface built with Tailwind CSS.",
+    ],
+    featuresId: [
+      "Mengunggah gambar baru ke dalam sistem.",
+      "Memperbarui gambar yang sudah pernah diunggah.",
+      "Menghapus gambar yang tidak diperlukan lagi.",
+      "Menyimpan metadata gambar di database PostgreSQL melalui Prisma Client.",
+      "Menyediakan antarmuka sederhana, minimalis, dan responsif yang dibangun dengan Tailwind CSS.",
+    ],
+    impact: [
+      "Applied Next.js concepts through an individual project developed while following YouTube tutorials.",
+      "Practiced connecting a Next.js front end to a PostgreSQL database using Prisma Client.",
+      "Demonstrated CRUD operations for image data with a user-friendly interface.",
+    ],
+    impactId: [
+      "Menerapkan konsep Next.js melalui proyek individu yang dikembangkan dengan mengikuti tutorial YouTube.",
+      "Mempraktikkan koneksi front end Next.js ke database PostgreSQL menggunakan Prisma Client.",
+      "Menunjukkan operasi CRUD untuk data gambar dengan antarmuka yang mudah digunakan.",
+    ],
+    collaboration: COLLABORATION["upload-images"],
+    gallery: [
+      "/projects/upload-images/upload-images-1.webp",
+      "/projects/upload-images/upload-images-2.webp",
+    ],
+  },
   {
     id: "ngemeals",
     title: "Ngemeals - Meal Discovery and Recipe Explorer",

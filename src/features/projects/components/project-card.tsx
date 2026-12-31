@@ -23,6 +23,11 @@ const SHORT_PROJECT_NAMES: Record<
   string,
   { name: string; desc: string; descId?: string }
 > = {
+  "upload-images": {
+    name: "Upload Images",
+    desc: "Next.js Image Management App",
+    descId: "Aplikasi Pengelolaan Gambar Next.js",
+  },
   ngemeals: {
     name: "Ngemeals",
     desc: "Meal Discovery and Recipe Explorer",
